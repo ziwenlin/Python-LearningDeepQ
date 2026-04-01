@@ -1,0 +1,7 @@
+/venv/
+/build/
+/logs/
+/models/
+/.idea/
+*.pyc
+*zip
